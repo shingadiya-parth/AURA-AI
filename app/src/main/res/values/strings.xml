@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">AURA AI</string>
+    <string name="accessibility_service_label">AURA AI Phone Agent</string>
+    <string name="accessibility_service_description">Lets AURA AI read visible screen structure and perform permitted UI actions (tap, scroll, type, back) during user-initiated tasks. Financial, UPI, banking, and OTP screens are permanently blocked.</string>
+    <string name="notification_channel_tasks">Autonomous Task Execution</string>
+    <string name="notification_channel_tasks_desc">Live progress, pause, resume, and emergency stop controls for active AURA AI tasks.</string>
+    <string name="notification_channel_overlay">Floating Assistant</string>
+    <string name="notification_channel_overlay_desc">Keeps the draggable AURA AI bubble accessible across apps when enabled by the user.</string>
+    <string name="notification_channel_capture">Screen Capture Session</string>
+    <string name="notification_channel_capture_desc">Visible indicator whenever user-approved screen capture is active for visual understanding.</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Emergency Stop</string>
+    <string name="action_close_bubble">Close</string>
+</resources>
